@@ -1,0 +1,5 @@
+train: #Add your own path(s), ex: [train/images, train2/images]
+val:  #Add your own path(s), ex:[val/images, val/images]
+test: ./../testImages
+nc: 2
+names: ['building', 'vehicle']
